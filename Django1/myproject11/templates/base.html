@@ -1,0 +1,19 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Portfolio</title>
+        <link href="{% static 'css/style.css' %}" rel="stylesheet">
+
+    </head>
+    <body>
+        <h1 style="text-align: center;">This is the home page of one project</h1>
+        {% include 'navbar.html' %}
+        <main>
+            {% block content %}
+            {% endblock %}
+        </main>
+        {% include 'footer.html' %}
+
+    </body>
+</html>

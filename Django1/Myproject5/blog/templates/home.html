@@ -1,0 +1,23 @@
+<html>
+    <body>
+
+        <h1>Name:{{name}}</h1>
+        <h2>Age:{{Age}}</h2>
+        <h2>Skill:{{skill.0}}</h2>
+        <h3>Skill:{{skill}}</h3>
+        <h2>User_name:{{user.name}}</h2>
+        <h2>User_Age:{{user.age}}</h2>
+        <h2>BLOG INFO</H2>
+        <h2>title:{{blog.title}}</h2>
+        <h2>Author Name:{{author.name}}</h2>
+        <h2>content:{{blog.content}}</h2>
+        <h2>content:{{blog.content|safe}}</h2>
+        <h2>created_at:{{blog.created_at}}</h2>
+
+        <h2>Default value</h2>
+        <h2>Default Empty Value:{{empty_at|default:"No value provided"}}</h2>
+        <h2>Default Empty Value:{{empty_at|default_if_none:"No value"}}</h2>
+
+    </body>
+</html>
+

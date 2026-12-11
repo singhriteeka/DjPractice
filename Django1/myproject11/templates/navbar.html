@@ -1,0 +1,14 @@
+<header class="header">
+{% load static %}
+
+<img src="{% static 'images/' %}" alt="LOGO" class='logo'>
+
+<nav>
+    <ul>
+        <li><a href="{% url 'home' %}">Home</li>
+        <li><a href="{% url 'about' %}">About</li>
+        <li><a href="{% url 'contact' %}">Contact</li>
+    </ul>
+</nav>
+
+</header>

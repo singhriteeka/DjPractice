@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Login Page</title>
+    </head>
+    <body>
+        {% comment %} <h1 style="text-align: center;">This is the home page project</h1> {% endcomment %}
+        <h1>Contact Us</h1>
+        <form action="{% url 'submit_contact' %}" method="POST">
+            {% csrf_token %}
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" ></textarea><br><br>
+
+            <input type="submit" value="Submit">
+
+        </form>
+    </body>
+</html>
